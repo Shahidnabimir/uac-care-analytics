@@ -27,6 +27,7 @@ Core Process KPIs
 • Pipeline Throughput Rate: Total Discharges ÷ Total Apprehensions
 • Backlog Accumulation Rate: Apprehensions − Discharges
 • Outcome Stability Score: 1 − (14-Day Rolling Std Dev ÷ 14-Day Rolling Mean of Discharge Effectiveness)
+
 <img width="951" height="532" alt="Screenshot 2026-12-11 202715" src="https://github.com/user-attachments/assets/826eb9d3-7ae2-474a-81d3-5af3b97afca5" />
 
 
