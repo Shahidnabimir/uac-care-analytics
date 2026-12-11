@@ -8,7 +8,7 @@ Project Links & Deliverables
 
 • Live Interactive Dashboard: Launch Streamlit Application
 
-• Published Research Paper (Open Access): View on Zenodo | https://zenodo.org/records/25095573
+• Published Research Paper (Open Access): View on Zenodo https://zenodo.org/records/25095573
 
 • Author: Shahid Nabi Mir | Data Analytics Intern, Unified Mentor
 
