@@ -1,55 +1,76 @@
-UAC Care Transition & Placement Outcome Analytics (2023–2025)
 
-An interactive longitudinal data analytics dashboard built with Python, Pandas, NumPy, Plotly, and Streamlit to evaluate custody pipeline velocity, shelter capacity load, and sponsor reunification efficiency across 720 reporting days (2023–2025).
-Live Interactive Dashboard: [https://uac-care-analytics-hgdawcjczbfernkrbnglhk.streamlit.app/]
+Care Transition Efficiency & Placement Outcome Analytics (2023–2025)
 
-Executive Overview
 
-Timely transition of Unaccompanied Alien Children (UAC) from Customs and Border Protection (CBP) apprehension into Department of Health and Human Services (HHS) shelter care—and ultimately to vetted sponsors—is critical for child welfare and operational capacity management. This project analyzes daily pipeline throughput, year-over-year volume shifts, and weekday vs. weekend operational bottlenecks.
+An end-to-end process analytics pipeline and interactive decision-support dashboard evaluating transition velocity, bottleneck accumulation, and sponsor placement stability across the U.S. Unaccompanied Alien Children (UAC) custody workflow (CBP Custody → HHS Care → Sponsor Reunification).
 
-Key Empirical Findings (720 Reporting Days)
+Project Links & Deliverables
 
-• Overall Pipeline Volume: Tracked 67,337 total CBP apprehensions, 92,641 transfers to HHS custody, and 124,853 sponsor discharges, yielding an overall Throughput Ratio of 1.85 (net system drawdown over the multi-year window).
-• Transfer vs. Discharge Velocity: Achieved a 69.10% Mean Transfer Efficiency (CBP to HHS) alongside a 2.37% Mean Discharge Effectiveness (daily sponsor placement rate relative to active HHS shelter load).
-• Multi-Year Contraction & Stabilization (2023–2025):
-	• 2023 (230 days): High operational volume averaging 117.63 daily inflows, 8,646.07 active HHS shelter load, and 288.02 daily discharges (83.00% transfer efficiency; 3.34% discharge effectiveness).
-	• 2024 (251 days): Peak daily inflow average of 148.07 with 7,042.96 average HHS load and 205.93 daily discharges (78.34% transfer efficiency; 2.90% discharge effectiveness).
-	• 2025 (239 days): Sharp reduction in daily inflows to 13.03 and active HHS shelter load down to 2,542.84, with 28.95 daily discharges (46.03% transfer efficiency; 0.90% discharge effectiveness).
-• Weekday vs. Weekend Dynamics: Across 590 weekdays vs. 130 weekend reporting days, weekend operations actually recorded slightly higher transfer efficiency (70.01% vs. 68.90%), higher discharge effectiveness (2.84% vs. 2.27%), and a steeper net backlog drawdown (-117.90 vs. -71.51).
+• Live Interactive Dashboard: Launch Streamlit Application
+• Published Research Paper (Open Access): View on Zenodo | https://zenodo.org/records/25095573
+• Author: Shahid Nabi Mir | Data Analytics Intern, Unified Mentor
 
-Project Architecture
 
-Show Code
-Download diagram SVG
+Key Analytical Findings (720 Reporting Days)
 
-Tech Stack
+• Net Multi-Year Clearance: Across 720 reporting days (2023–2025), 124,853 sponsor discharges outpaced 67,337 CBP apprehensions, yielding a cumulative Throughput Ratio of 1.85x (-57,516 net backlog reduction).
+• Primary Structural Bottleneck: Front-end CBP-to-HHS transfers averaged 69.10% Transfer Efficiency, whereas back-end sponsor placement averaged 2.37% Discharge Effectiveness, identifying sponsor vetting and discharge logistics as the core pacing constraint.
+• 2025 Low-Inflow Stagnation: Daily apprehensions contracted by over 90% from 2024 (148.07) to 2025 (13.03), yet Discharge Effectiveness also dropped from 2.90% to 0.90%, highlighting persistent complex cases in residual shelter loads.
+• Weekend Operational Resilience: Weekend reporting cycles outperformed weekdays across transfer efficiency (70.01% vs. 68.90%), discharge effectiveness (2.84% vs. 2.27%), and net daily backlog drawdown (-117.90 vs. -71.51).
 
-• Frontend & Deployment: Streamlit, Streamlit Community Cloud
-• Data Manipulation & Math: Python 3.13, Pandas, NumPy
-• Interactive Visualization: Plotly Express / Plotly Graph Objects
+Core Process KPIs
 
-Run Locally
+• Transfer Efficiency Ratio: Transfers to HHS ÷ Active CBP Custody
+• Discharge Effectiveness Index: Discharges ÷ Active HHS Care
+• Pipeline Throughput Rate: Total Discharges ÷ Total Apprehensions
+• Backlog Accumulation Rate: Apprehensions − Discharges
+• Outcome Stability Score: 1 − (14-Day Rolling Std Dev ÷ 14-Day Rolling Mean of Discharge Effectiveness)
+<img width="951" height="532" alt="Screenshot 2026-12-11 202715" src="https://github.com/user-attachments/assets/826eb9d3-7ae2-474a-81d3-5af3b97afca5" />
 
-1. Clone the repository:bash
-git clone https://github.com/Shahidnabimir/uac-care-analytics
+
+Repository Structure
+
+## Repository Structure
+
+```text
+uac-care-analytics/
+├── app.py                # Main Streamlit dashboard UI & threshold alert engine
+├── data_processor.py     # Data cleaning, feature engineering & KPI computations
+├── charts.py             # Interactive Plotly visualizations (Sankey, trends, backlog)
+├── eda_insights.py       # Statistical summary script for longitudinal & regime analysis
+├── uac_data.csv          # Operational flow dataset (2023–2025)
+├── requirements.txt      # Python dependencies
+└── README.md             # Project documentation
+```
+
+
+## Run Locally
+git clone https://github.com/<YOUR-USERNAME>/uac-care-analytics.git
 cd uac-care-analytics
-Use code with caution.
-
-
-2. Create and activate a virtual environment:bash
 python -m venv venv
-# Windows PowerShell:
-.\venv\Scripts\Activate.ps1
-# macOS/Linux:
-source venv/bin/activate
-Use code with caution.
-
-
-3. Install dependencies:bash
+venv\Scripts\activate
 pip install -r requirements.txt
-Use code with caution.
-
-
-4. Launch the Streamlit dashboard:bash
 streamlit run app.py
-Use code with caution.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
