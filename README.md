@@ -34,6 +34,8 @@ Run Locally
 git clone https://github.com/Shahidnabimir/uac-care-analytics
 cd uac-care-analytics
 Use code with caution.
+
+
 2. Create and activate a virtual environment:bash
 python -m venv venv
 # Windows PowerShell:
@@ -41,9 +43,13 @@ python -m venv venv
 # macOS/Linux:
 source venv/bin/activate
 Use code with caution.
+
+
 3. Install dependencies:bash
 pip install -r requirements.txt
 Use code with caution.
+
+
 4. Launch the Streamlit dashboard:bash
 streamlit run app.py
 Use code with caution.
