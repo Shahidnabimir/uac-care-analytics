@@ -48,7 +48,6 @@ uac-care-analytics/
 
 
 ## Run Locally
-git clone https://github.com/<YOUR-USERNAME>/uac-care-analytics.git
 cd uac-care-analytics
 python -m venv venv
 venv\Scripts\activate
