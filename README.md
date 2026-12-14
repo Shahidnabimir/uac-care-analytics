@@ -48,11 +48,11 @@ uac-care-analytics/
 
 
 ## Run Locally
-cd uac-care-analytics
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-streamlit run app.py
+# cd uac-care-analytics
+# python -m venv venv
+# venv\Scripts\activate
+# pip install -r requirements.txt
+# streamlit run app.py
 
 
 
